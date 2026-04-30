@@ -3,23 +3,20 @@
 A lightweight, web‑based application to manage and visualize personal finances.  
 This project provides a simple dashboard for tracking income, expenses, and savings with an intuitive interface.
 
----
+## 📂 Folder Structure
 
-## 📂 Project Structure
-Financial_Tracker/
-├── dashboard.html        # Main dashboard with financial overview
-├── index.html            # Landing page
-├── login.html            # User authentication page
-├── css/                  # Stylesheets
-├── js/                   # JavaScript logic
-├── node_modules/         # Dependencies
-├── package.json          # Project metadata & dependencies
-├── package-lock.json     # Dependency lock file
-└── README.md             # Project documentation
+```text
+📦 Financial_Tracker/
+ ┣ 📜 dashboard.html       # Main dashboard with financial overview
+ ┣ 📜 index.html           # Landing page
+ ┣ 📜 login.html           # User authentication page
+ ┣ 📂 css/                 # Stylesheets for layout and design
+ ┣ 📂 js/                  # JavaScript logic and interactivity
+ ┣ 📂 node_modules/        # Installed project dependencies
+ ┣ 📜 package.json         # Project metadata & dependencies
+ ┣ 📜 package-lock.json    # Dependency lock file for reproducible builds
+ ┗ 📜 README.md            # Project documentation
 
-Code
-
----
 
 ## 🚀 Features
 - **User Authentication**: Secure login page for personalized tracking.
