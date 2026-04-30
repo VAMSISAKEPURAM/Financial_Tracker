@@ -16,9 +16,9 @@ This project provides a simple dashboard for tracking income, expenses, and savi
  ┣ 📜 package.json         # Project metadata & dependencies
  ┣ 📜 package-lock.json    # Dependency lock file for reproducible builds
  ┗ 📜 README.md            # Project documentation
+```
 
-
-## 🚀 Features
+ 🚀 Features
 - **User Authentication**: Secure login page for personalized tracking.
 - **Dashboard Overview**: Visualize income, expenses, and savings.
 - **Responsive Design**: Built with HTML/CSS for cross‑device compatibility.
